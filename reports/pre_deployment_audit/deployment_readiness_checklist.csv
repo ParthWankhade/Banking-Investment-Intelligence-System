@@ -1,0 +1,19 @@
+﻿area,status,evidence / action
+Local app availability,PASS,HTTP localhost:8501 returned 200 at audit time
+Registered page rendering,PASS,18/18 Streamlit AppTest pages rendered
+Automated test coverage,PASS WITH LIMIT,41 test methods/checks passed; pytest CLI absent
+Browser visual/responsive validation,NOT TESTED,AppTest does not verify browser layout or viewport behavior
+Model 1 saved artifact load/prediction,PASS,Saved pipeline tested; selected RF
+Model 1 performance review,REVIEW,F1 0.4939; recall 0.6113; precision 0.4143; AP 0.4725; inspect threshold and operational costs
+Model 1 MLP convergence,REVIEW,16 CV convergence warnings at max_iter 300; do not treat as a final optimized model
+Model 2 saved artifact load/prediction,PASS,Lasso metadata and predictions reviewed
+Model 2 predictive validity,REVIEW,"Holdout 85; R2 0.4807, RMSE 1.058; stated intention only"
+Model 2 source documentation,REVIEW,Dataset n=423 vs linked article n=321; BEH equals MUTUAL_FUNDS in all rows despite reverse-code description
+Layer 3 rule behavior,PASS WITH LIMIT,Six combinations and boundaries tested; rule-based illustrative scenario only
+Feature and target leakage,PASS WITH LIMIT,duration excluded; post-call feature should remain excluded in production
+Fairness / calibration / external validation,NOT TESTED,No such evaluation performed
+Windows policy compatibility,BLOCKED,SAC/WDAC Code Integrity enforcement blocked SciPy cp315 extension
+Fresh install / deployment rehearsal,NOT TESTED,No clean deployment attempted
+Secrets/path scan,PASS WITH LIMIT,No exposed secrets or user-specific absolute paths found by scoped source scan; not a full security review
+Encoding / UI text,REVIEW,Mojibake-looking strings should be reviewed against UTF-8 source before external release
+External deployment decision,NOT READY,Controlled local demo only pending policy-compatible runtime and listed reviews

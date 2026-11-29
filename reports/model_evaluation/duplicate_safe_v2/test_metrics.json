@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.8589117925559036,
+  "precision": 0.41429197720298117,
+  "recall": 0.611254851228978,
+  "f1_score": 0.49385941991115756,
+  "roc_auc": 0.8046714352565802,
+  "average_precision": 0.47245961982430185,
+  "scoring_method": "predict_proba",
+  "test_rows": 13729
+}

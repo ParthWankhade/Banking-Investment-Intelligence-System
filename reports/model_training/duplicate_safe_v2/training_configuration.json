@@ -1,0 +1,429 @@
+{
+  "experiment": "duplicate_safe_v2",
+  "execution_timestamp_utc": "2026-11-21T18:59:13.348308+00:00",
+  "source_path": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\data\\raw\\01_original_dataset.csv",
+  "source_sha256_before_and_after": "5797716d254c8259177486baf6b0695df48c2fa8e33bda4c40c2fbf5cf34e475",
+  "split_manifest_path": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\data\\splits\\duplicate_safe_v2\\manifest.json",
+  "split_manifest_sha256": "b044040ae4d8d584855d2a96773fc41cfc2b8b390f9ddcf1efc15597480dfb80",
+  "train_indices_path": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\data\\splits\\duplicate_safe_v2\\train_indices.csv",
+  "test_indices_path": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\data\\splits\\duplicate_safe_v2\\test_indices.csv",
+  "cv_folds_path": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\reports\\splitting\\duplicate_safe_v2\\grid_search_cv_splits.json",
+  "cv_folds_sha256": "9a387cda150b4f7cdc4f3a47f92a0c76751e63ba679f8deb6ce80780fc63b703",
+  "training_rows": 27459,
+  "test_rows": 13729,
+  "training_class_distribution": {
+    "no": 24365,
+    "yes": 3094
+  },
+  "test_class_distribution": {
+    "no": 12183,
+    "yes": 1546
+  },
+  "model_features": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed",
+    "previously_contacted",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "excluded_features": [
+    "duration",
+    "y",
+    "duplicate_group_id"
+  ],
+  "cv_fold_assignments_shared_by_models": [
+    "svm",
+    "decision_tree",
+    "knn",
+    "naive_bayes",
+    "mlp",
+    "random_forest"
+  ],
+  "cv_metric_scoring": [
+    "f1",
+    "precision",
+    "recall",
+    "accuracy"
+  ],
+  "cv_refit": false,
+  "cv_parameters": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "model_configurations": [
+    {
+      "model": "svm",
+      "estimator_parameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": "auto",
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 10000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "parameter_grid": {
+        "classifier__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "scale_numeric": true,
+      "dense_output": false
+    },
+    {
+      "model": "decision_tree",
+      "estimator_parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "parameter_grid": {
+        "classifier__criterion": [
+          "gini",
+          "entropy"
+        ],
+        "classifier__max_depth": [
+          null,
+          12
+        ],
+        "classifier__min_samples_split": [
+          2,
+          10
+        ],
+        "classifier__min_samples_leaf": [
+          1,
+          5
+        ]
+      },
+      "scale_numeric": false,
+      "dense_output": false
+    },
+    {
+      "model": "knn",
+      "estimator_parameters": {
+        "algorithm": "brute",
+        "leaf_size": 30,
+        "metric": "minkowski",
+        "metric_params": null,
+        "n_jobs": 1,
+        "n_neighbors": 5,
+        "p": 2,
+        "weights": "uniform"
+      },
+      "parameter_grid": {
+        "classifier__n_neighbors": [
+          5,
+          15
+        ],
+        "classifier__weights": [
+          "uniform",
+          "distance"
+        ],
+        "classifier__p": [
+          1,
+          2
+        ]
+      },
+      "scale_numeric": true,
+      "dense_output": false
+    },
+    {
+      "model": "naive_bayes",
+      "estimator_parameters": {
+        "priors": null,
+        "var_smoothing": 1e-09
+      },
+      "parameter_grid": {
+        "classifier__var_smoothing": [
+          1e-11,
+          1e-09,
+          1e-07
+        ]
+      },
+      "scale_numeric": true,
+      "dense_output": true
+    },
+    {
+      "model": "mlp",
+      "estimator_parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": "auto",
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+          100
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "max_fun": 15000,
+        "max_iter": 300,
+        "momentum": 0.9,
+        "n_iter_no_change": 10,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+      },
+      "parameter_grid": {
+        "classifier__hidden_layer_sizes": [
+          [
+            50
+          ],
+          [
+            50,
+            25
+          ]
+        ],
+        "classifier__alpha": [
+          0.0001,
+          0.001
+        ]
+      },
+      "scale_numeric": true,
+      "dense_output": true
+    },
+    {
+      "model": "random_forest",
+      "estimator_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "parameter_grid": {
+        "classifier__n_estimators": [
+          100,
+          200
+        ],
+        "classifier__max_depth": [
+          null,
+          12
+        ],
+        "classifier__min_samples_split": [
+          2,
+          5
+        ],
+        "classifier__min_samples_leaf": [
+          1,
+          5
+        ],
+        "classifier__max_features": [
+          "sqrt"
+        ]
+      },
+      "scale_numeric": false,
+      "dense_output": false
+    }
+  ],
+  "final_selected_model_refit_on_full_training_data": true,
+  "test_evaluations": 1,
+  "random_state": 42,
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "scikit_learn_version": "1.9.1",
+  "selected_model": "random_forest",
+  "selected_best_parameters": {
+    "classifier__max_depth": 12,
+    "classifier__max_features": "sqrt",
+    "classifier__min_samples_leaf": 1,
+    "classifier__min_samples_split": 5,
+    "classifier__n_estimators": 200
+  },
+  "selected_model_final_fit_seconds": 17.810366300007445,
+  "test_metric_score_method": "predict_proba",
+  "warnings_by_model_and_category": {
+    "mlp": {
+      "ConvergenceWarning": 16
+    }
+  },
+  "warnings": [
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    },
+    {
+      "model": "mlp",
+      "phase": "cross_validation",
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.",
+      "filename": "C:\\Users\\parth\\OneDrive\\Desktop\\AIML_PROJ\\BankMarketingPredictionSystem\\.venv\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py",
+      "lineno": 785
+    }
+  ],
+  "run_started_at_utc": "2026-11-21T18:20:13.407712+00:00",
+  "run_finished_at_utc": "2026-11-21T18:59:13.348308+00:00",
+  "total_run_duration_seconds": 2339.945569000003,
+  "validation_smoke_prediction_on_training_sample": 0
+}

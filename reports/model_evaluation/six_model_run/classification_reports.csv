@@ -1,0 +1,31 @@
+model,class_or_average,precision,recall,f1_score,support
+Linear SVM,no,0.94625933,0.85598322,0.89886026,10964
+Linear SVM,yes,0.35233798,0.61709770,0.44856397,1392
+Linear SVM,macro avg,0.64929865,0.73654046,0.67371212,12356
+Linear SVM,weighted avg,0.87934944,0.82907090,0.84813086,12356
+Linear SVM,accuracy,,,0.82907090,12356
+Decision Tree,no,0.94085860,0.85753375,0.89726583,10964
+Decision Tree,yes,0.33897588,0.57543103,0.42663116,1392
+Decision Tree,macro avg,0.63991724,0.71648239,0.66194849,12356
+Decision Tree,weighted avg,0.87305181,0.82575267,0.84424515,12356
+Decision Tree,accuracy,,,0.82575267,12356
+K-Nearest Neighbors,no,0.91447823,0.96552353,0.93930790,10964
+K-Nearest Neighbors,yes,0.51538462,0.28879310,0.37016575,1392
+K-Nearest Neighbors,macro avg,0.71493142,0.62715832,0.65473682,12356
+K-Nearest Neighbors,weighted avg,0.86951721,0.88928456,0.87518958,12356
+K-Nearest Neighbors,accuracy,,,0.88928456,12356
+Gaussian Naive Bayes,no,0.93551202,0.87987961,0.90684339,10964
+Gaussian Naive Bayes,yes,0.35567515,0.52227011,0.42316647,1392
+Gaussian Naive Bayes,macro avg,0.64559359,0.70107486,0.66500493,12356
+Gaussian Naive Bayes,weighted avg,0.87018887,0.83959210,0.85235341,12356
+Gaussian Naive Bayes,accuracy,,,0.83959210,12356
+Multi-Layer Perceptron (MLP),no,0.91142271,0.97227289,0.94086496,10964
+Multi-Layer Perceptron (MLP),yes,0.53939394,0.25574713,0.34697856,1392
+Multi-Layer Perceptron (MLP),macro avg,0.72540832,0.61401001,0.64392176,12356
+Multi-Layer Perceptron (MLP),weighted avg,0.86951076,0.89155066,0.87395901,12356
+Multi-Layer Perceptron (MLP),accuracy,,,0.89155066,12356
+Random Forest,no,0.94523879,0.88635534,0.91485055,10964
+Random Forest,yes,0.39951807,0.59554598,0.47822325,1392
+Random Forest,macro avg,0.67237843,0.74095066,0.69653690,12356
+Random Forest,weighted avg,0.88375908,0.85359340,0.86566107,12356
+Random Forest,accuracy,,,0.85359340,12356

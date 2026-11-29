@@ -1,0 +1,1 @@
+Edge PDF rendering failed (CalledProcessError); a 2-page text PDF was generated with the Python standard library fallback.

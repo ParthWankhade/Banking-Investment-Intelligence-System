@@ -1,0 +1,62 @@
+{
+  "svm": {
+    "display_name": "Support Vector Machine (LinearSVC)",
+    "best_parameters": {
+      "classifier__C": 10.0
+    },
+    "best_mean_cv_f1": 0.4523339741477292,
+    "candidate_index": 2
+  },
+  "decision_tree": {
+    "display_name": "Decision Tree",
+    "best_parameters": {
+      "classifier__criterion": "entropy",
+      "classifier__max_depth": 12,
+      "classifier__min_samples_leaf": 5,
+      "classifier__min_samples_split": 2
+    },
+    "best_mean_cv_f1": 0.4355497130631769,
+    "candidate_index": 14
+  },
+  "knn": {
+    "display_name": "K-Nearest Neighbors",
+    "best_parameters": {
+      "classifier__n_neighbors": 5,
+      "classifier__p": 1,
+      "classifier__weights": "uniform"
+    },
+    "best_mean_cv_f1": 0.37238729363972317,
+    "candidate_index": 0
+  },
+  "naive_bayes": {
+    "display_name": "Gaussian Naive Bayes",
+    "best_parameters": {
+      "classifier__var_smoothing": 1e-07
+    },
+    "best_mean_cv_f1": 0.4166577292881207,
+    "candidate_index": 2
+  },
+  "mlp": {
+    "display_name": "Multi-Layer Perceptron (MLP)",
+    "best_parameters": {
+      "classifier__alpha": 0.0001,
+      "classifier__hidden_layer_sizes": [
+        50
+      ]
+    },
+    "best_mean_cv_f1": 0.37366127775780134,
+    "candidate_index": 0
+  },
+  "random_forest": {
+    "display_name": "Random Forest",
+    "best_parameters": {
+      "classifier__max_depth": 12,
+      "classifier__max_features": "sqrt",
+      "classifier__min_samples_leaf": 1,
+      "classifier__min_samples_split": 5,
+      "classifier__n_estimators": 200
+    },
+    "best_mean_cv_f1": 0.4941302671541605,
+    "candidate_index": 11
+  }
+}

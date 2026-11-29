@@ -1,0 +1,26 @@
+{
+  "model_name": "Lasso",
+  "target": "(BI1 + BI2) / 2",
+  "features": [
+    "FQPB",
+    "PBC1",
+    "PBC2",
+    "PBC3",
+    "PBC4",
+    "RP1",
+    "RP2",
+    "RP3",
+    "RA1",
+    "RA2",
+    "RA3"
+  ],
+  "feature_types": "documented 1-7 ordinal survey responses",
+  "sklearn_version": "1.9.1",
+  "training_rows": 338,
+  "test_rows": 85,
+  "random_state": 42,
+  "best_params": {
+    "model__alpha": 0.1
+  },
+  "test_prediction_interpretation": "estimated self-reported one-year intention score on a 1-7 scale"
+}

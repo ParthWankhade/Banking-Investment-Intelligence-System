@@ -1,0 +1,10 @@
+feature,mean_used,population_standard_deviation_used,method,notes
+age,40.02406040594348,10.42112347183873,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+campaign,2.567592502670681,2.7699799162348966,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+pdays,0.22122948431582015,1.3488577507252628,z-score; statistics.pstdev (ddof=0),pdays 999 replaced with 0 before calculating parameters
+previous,0.17296299893172767,0.49489507197190363,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+emp.var.rate,0.0818855006312518,1.5709406698013326,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+cons.price.idx,93.57566436826261,0.5788330221069571,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+cons.conf.idx,-40.50260027192386,4.6281416720195905,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+euribor3m,3.621290812858114,1.7344263494718772,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only
+nr.employed,5167.0359109449355,72.25065056854487,z-score; statistics.pstdev (ddof=0),computed over all source records for demonstration only

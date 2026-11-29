@@ -1,0 +1,19 @@
+﻿page,section,AppTest status,browser visual/responsive test
+Dashboard,Dashboard,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Dataset Explorer,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Exploratory Data Analysis,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Preprocessing,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Model Development,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Train/Test and Cross-Validation,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Model Evaluation,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Customer Prediction,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Bulk Prediction,Model 1,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Dataset Explorer,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Exploratory Data Analysis,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Preprocessing,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Model Development,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Train/Test and Cross-Validation,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Model Evaluation,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Investment Intention Prediction,Model 2,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Cross-Layer Decision Support,Layer 3,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check
+Ethical Considerations,Governance,PASS — AppTest rendered,NOT TESTED — no browser automation/manual viewport check

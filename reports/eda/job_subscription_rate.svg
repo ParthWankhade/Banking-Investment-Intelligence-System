@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Subscription Rate by Job</title>
+<desc id="desc">Percent of customers with y=yes in each job category; categories are ordered by observed rate.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Subscription Rate by Job</text>
+<line x1="185.00" y1="62" x2="185.00" y2="490" stroke="#e1e5eb"/>
+<text x="185.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">0%</text>
+<line x1="260.00" y1="62" x2="260.00" y2="490" stroke="#e1e5eb"/>
+<text x="260.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">5%</text>
+<line x1="335.00" y1="62" x2="335.00" y2="490" stroke="#e1e5eb"/>
+<text x="335.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">10%</text>
+<line x1="410.00" y1="62" x2="410.00" y2="490" stroke="#e1e5eb"/>
+<text x="410.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">15%</text>
+<line x1="485.00" y1="62" x2="485.00" y2="490" stroke="#e1e5eb"/>
+<text x="485.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">20%</text>
+<line x1="560.00" y1="62" x2="560.00" y2="490" stroke="#e1e5eb"/>
+<text x="560.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">25%</text>
+<line x1="635.00" y1="62" x2="635.00" y2="490" stroke="#e1e5eb"/>
+<text x="635.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">30%</text>
+<line x1="710.00" y1="62" x2="710.00" y2="490" stroke="#e1e5eb"/>
+<text x="710.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">35%</text>
+<line x1="785.00" y1="62" x2="785.00" y2="490" stroke="#e1e5eb"/>
+<text x="785.00" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">40%</text>
+<text x="175" y="89" text-anchor="end" font-family="Arial,sans-serif" font-size="12">student</text>
+<rect class="bar" data-category="student" data-value="0.314285714286" data-count="875" data-yes="275" x="185" y="73" width="471.43" height="22" fill="#e76f51"/>
+<text x="662.43" y="89" font-family="Arial,sans-serif" font-size="11">31.43% (n=875)</text>
+<text x="175" y="124" text-anchor="end" font-family="Arial,sans-serif" font-size="12">retired</text>
+<rect class="bar" data-category="retired" data-value="0.252325581395" data-count="1720" data-yes="434" x="185" y="108" width="378.49" height="22" fill="#e76f51"/>
+<text x="569.49" y="124" font-family="Arial,sans-serif" font-size="11">25.23% (n=1,720)</text>
+<text x="175" y="159" text-anchor="end" font-family="Arial,sans-serif" font-size="12">unemployed</text>
+<rect class="bar" data-category="unemployed" data-value="0.142011834320" data-count="1014" data-yes="144" x="185" y="143" width="213.02" height="22" fill="#e76f51"/>
+<text x="404.02" y="159" font-family="Arial,sans-serif" font-size="11">14.20% (n=1,014)</text>
+<text x="175" y="194" text-anchor="end" font-family="Arial,sans-serif" font-size="12">admin.</text>
+<rect class="bar" data-category="admin." data-value="0.129725580503" data-count="10422" data-yes="1352" x="185" y="178" width="194.59" height="22" fill="#e76f51"/>
+<text x="385.59" y="194" font-family="Arial,sans-serif" font-size="11">12.97% (n=10,422)</text>
+<text x="175" y="229" text-anchor="end" font-family="Arial,sans-serif" font-size="12">management</text>
+<rect class="bar" data-category="management" data-value="0.112175102599" data-count="2924" data-yes="328" x="185" y="213" width="168.26" height="22" fill="#e76f51"/>
+<text x="359.26" y="229" font-family="Arial,sans-serif" font-size="11">11.22% (n=2,924)</text>
+<text x="175" y="264" text-anchor="end" font-family="Arial,sans-serif" font-size="12">unknown</text>
+<rect class="bar" data-category="unknown" data-value="0.112121212121" data-count="330" data-yes="37" x="185" y="248" width="168.18" height="22" fill="#e76f51"/>
+<text x="359.18" y="264" font-family="Arial,sans-serif" font-size="11">11.21% (n=330)</text>
+<text x="175" y="299" text-anchor="end" font-family="Arial,sans-serif" font-size="12">technician</text>
+<rect class="bar" data-category="technician" data-value="0.108260418211" data-count="6743" data-yes="730" x="185" y="283" width="162.39" height="22" fill="#e76f51"/>
+<text x="353.39" y="299" font-family="Arial,sans-serif" font-size="11">10.83% (n=6,743)</text>
+<text x="175" y="334" text-anchor="end" font-family="Arial,sans-serif" font-size="12">self-employed</text>
+<rect class="bar" data-category="self-employed" data-value="0.104855735398" data-count="1421" data-yes="149" x="185" y="318" width="157.28" height="22" fill="#e76f51"/>
+<text x="348.28" y="334" font-family="Arial,sans-serif" font-size="11">10.49% (n=1,421)</text>
+<text x="175" y="369" text-anchor="end" font-family="Arial,sans-serif" font-size="12">housemaid</text>
+<rect class="bar" data-category="housemaid" data-value="0.100000000000" data-count="1060" data-yes="106" x="185" y="353" width="150.00" height="22" fill="#e76f51"/>
+<text x="341.00" y="369" font-family="Arial,sans-serif" font-size="11">10.00% (n=1,060)</text>
+<text x="175" y="404" text-anchor="end" font-family="Arial,sans-serif" font-size="12">entrepreneur</text>
+<rect class="bar" data-category="entrepreneur" data-value="0.085164835165" data-count="1456" data-yes="124" x="185" y="388" width="127.75" height="22" fill="#e76f51"/>
+<text x="318.75" y="404" font-family="Arial,sans-serif" font-size="11">8.52% (n=1,456)</text>
+<text x="175" y="439" text-anchor="end" font-family="Arial,sans-serif" font-size="12">services</text>
+<rect class="bar" data-category="services" data-value="0.081380700428" data-count="3969" data-yes="323" x="185" y="423" width="122.07" height="22" fill="#e76f51"/>
+<text x="313.07" y="439" font-family="Arial,sans-serif" font-size="11">8.14% (n=3,969)</text>
+<text x="175" y="474" text-anchor="end" font-family="Arial,sans-serif" font-size="12">blue-collar</text>
+<rect class="bar" data-category="blue-collar" data-value="0.068943159715" data-count="9254" data-yes="638" x="185" y="458" width="103.41" height="22" fill="#e76f51"/>
+<text x="294.41" y="474" font-family="Arial,sans-serif" font-size="11">6.89% (n=9,254)</text>
+<text x="485.0" y="540" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">Customers who subscribed (percent)</text>
+</svg>

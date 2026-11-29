@@ -1,0 +1,12 @@
+column,total_records,distinct_categories,mode,mode_frequency,mode_percentage
+job,41188,12,admin.,10422,25.303486
+marital,41188,4,married,24928,60.522482
+education,41188,8,university.degree,12168,29.542585
+default,41188,3,no,32588,79.120132
+housing,41188,3,yes,21576,52.384190
+loan,41188,3,no,33950,82.426920
+contact,41188,2,cellular,26144,63.474798
+month,41188,10,may,13769,33.429640
+day_of_week,41188,5,thu,8623,20.935709
+poutcome,41188,3,nonexistent,35563,86.343110
+y,41188,2,no,36548,88.734583

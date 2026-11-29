@@ -1,0 +1,7 @@
+split,target_value,target_label,records,split_records,percentage
+train,0,no,25584,28832,88.734739
+train,1,yes,3248,28832,11.265261
+train,all,all,28832,28832,100.000000
+test,0,no,10964,12356,88.734218
+test,1,yes,1392,12356,11.265782
+test,all,all,12356,12356,100.000000

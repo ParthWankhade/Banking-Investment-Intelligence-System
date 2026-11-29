@@ -1,0 +1,16 @@
+﻿ID,area,scope/result,status,evidence
+T001-T023,Model 1 and application unit tests,23 unittest tests,PASS,evidence/unittest_project.log
+T024-T034,Model 2 unit tests,11 unittest tests,PASS,evidence/unittest_model2.log
+T035-T041,Pytest-style extra checks,"7 plain Python checks, invoked without pytest",PASS,evidence/pytest_style_checks.log
+T042,Streamlit page rendering,18 pages via AppTest,PASS — no page exceptions,evidence/streamlit_apptest_pages.log
+T043,Model 1 required fields and prediction,"Empty form errors; synthetic input yielded class no, scores 65.9%/34.1%",PASS,evidence/streamlit_interactions.log
+T044,Model 2 questionnaire interaction,Blank inputs rejected; all 4s yielded 4.44/7,PASS,evidence/streamlit_interactions.log
+T045,Bulk upload UI,Missing file rejected; synthetic valid+invalid CSV gave 1 prediction and 1 invalid row,PASS,evidence/bulk_ui_test.log
+T046,Layer 3 default scenario,YES plus score 4.0 rendered middle-band result,PASS,evidence/streamlit_interactions.log
+T047,"Datasets, metrics and chart files","Data checks, metric checks, 28 PNG decodes and 5 SVG parses",PASS,evidence/artifact_data_audit.log
+T048,Artifact integrity baseline,106 manifest-listed files; zero mismatches,PASS,evidence/artifact_data_audit.log
+T049,pytest CLI,pytest not installed in project venv,NOT RUN — dependency absent,evidence/pytest.log
+T050,"Browser layout, responsive behavior, tooltips",No browser automation/manual viewport check,NOT TESTED,
+T051,Clean external deployment / fresh environment,No deployment attempted,NOT TESTED,
+T052,"Fairness, probability calibration and external validity",No separate validation conducted in this audit,NOT TESTED,
+T053,Windows security incident reproduction,Prior 3077/3033 records inspected read-only; no additional import attempt,OBSERVED IN EVENT LOG,CodeIntegrity Operational; event record 345962

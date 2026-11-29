@@ -1,0 +1,115 @@
+{
+  "experiment_version": "v2",
+  "source_path": "data/raw/01_original_dataset.csv",
+  "source_sha256": "5797716d254c8259177486baf6b0695df48c2fa8e33bda4c40c2fbf5cf34e475",
+  "source_rows": 41188,
+  "random_seed": 42,
+  "model_feature_columns": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed",
+    "previously_contacted",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "target_column": "y",
+  "train_test_method": "StratifiedGroupKFold",
+  "train_test_parameters": {
+    "n_splits": 3,
+    "test_fold_number": 1,
+    "test_fraction_target": "approximately one third",
+    "selection_rationale": "Reserve one of three group-stratified folds for held-out testing; group constraints make the realized ratio approximate.",
+    "shuffle": true,
+    "random_state": 42
+  },
+  "cv_method": "StratifiedGroupKFold",
+  "cv_parameters": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "train_rows": 27459,
+  "test_rows": 13729,
+  "train_class_distribution": {
+    "no": 24365,
+    "yes": 3094
+  },
+  "test_class_distribution": {
+    "no": 12183,
+    "yes": 1546
+  },
+  "cv_fold_summary": [
+    {
+      "fold": 1,
+      "validation_records": 5491,
+      "no": 4872,
+      "yes": 619,
+      "no_percent": 88.72700783099617,
+      "yes_percent": 11.272992169003825
+    },
+    {
+      "fold": 2,
+      "validation_records": 5492,
+      "no": 4873,
+      "yes": 619,
+      "no_percent": 88.72906045156591,
+      "yes_percent": 11.270939548434086
+    },
+    {
+      "fold": 3,
+      "validation_records": 5493,
+      "no": 4874,
+      "yes": 619,
+      "no_percent": 88.73111232477699,
+      "yes_percent": 11.268887675223011
+    },
+    {
+      "fold": 4,
+      "validation_records": 5491,
+      "no": 4873,
+      "yes": 618,
+      "no_percent": 88.7452194500091,
+      "yes_percent": 11.254780549990894
+    },
+    {
+      "fold": 5,
+      "validation_records": 5492,
+      "no": 4873,
+      "yes": 619,
+      "no_percent": 88.72906045156591,
+      "yes_percent": 11.270939548434086
+    }
+  ],
+  "duplicate_analysis": {
+    "model_feature_duplicate_extra_occurrences": 2021,
+    "model_feature_distinct_duplicate_groups": 1710,
+    "model_feature_duplicate_rows": 3731,
+    "identical_feature_conflicting_target_groups": 237,
+    "conflicting_group_records": 542,
+    "conflicting_group_yes_records": 251,
+    "conflicting_group_no_records": 291,
+    "mixed_target_groups_retained": true
+  },
+  "validation": {
+    "every_row_exactly_once": true,
+    "no_duplicate_group_train_test": true,
+    "no_duplicate_group_cross_cv": true,
+    "cv_indices_valid": true,
+    "cv_training_validation_disjoint": true
+  },
+  "sklearn_version": "1.9.1"
+}

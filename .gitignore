@@ -1,0 +1,36 @@
+# Python bytecode and caches
+__pycache__/
+**/__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv.py315-blocked/
+venv/
+env/
+ENV/
+
+# Local databases and generated reports
+*.sqlite
+*.sqlite3
+*.db
+reports/*.pdf
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

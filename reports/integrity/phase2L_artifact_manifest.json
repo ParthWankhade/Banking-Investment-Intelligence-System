@@ -1,0 +1,544 @@
+{
+    "manifest_name":  "phase2L_artifact_manifest",
+    "baseline_type":  "new baseline for future integrity comparisons",
+    "created_at_utc":  "2026-11-22T05:12:52.2716898+00:00",
+    "scope":  "Raw and processed data; preprocessing, split, training, evaluation and historical reports; saved model artifacts.",
+    "limitations":  "This manifest records current bytes only. It does not prove that artifacts were unchanged during earlier phases.",
+    "exclusions":  [
+                       "This manifest itself",
+                       "Any file whose path contains test_predictions",
+                       "Temporary files, caches, logs, virtual environments, and generated Python bytecode"
+                   ],
+    "files":  [
+                  {
+                      "path":  "data/processed/.gitkeep",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file_size_bytes":  0
+                  },
+                  {
+                      "path":  "data/processed/02_preprocessed_dataset.csv",
+                      "sha256":  "323472b3f4e1557395a7780f405575e503a8c0d63b6f28372474db020111aa55",
+                      "file_size_bytes":  11862880
+                  },
+                  {
+                      "path":  "data/raw/.gitkeep",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file_size_bytes":  0
+                  },
+                  {
+                      "path":  "data/raw/01_original_dataset.csv",
+                      "sha256":  "5797716d254c8259177486baf6b0695df48c2fa8e33bda4c40c2fbf5cf34e475",
+                      "file_size_bytes":  4912041
+                  },
+                  {
+                      "path":  "data/splits/duplicate_safe_v1/manifest.json",
+                      "sha256":  "f514c9b03fe69bdf5e92bae0de6283ee30e5ec48d74ac053a2d668ea29240840",
+                      "file_size_bytes":  3353
+                  },
+                  {
+                      "path":  "data/splits/duplicate_safe_v1/test_indices.csv",
+                      "sha256":  "2e52dbbb8d671b7a5298b48cad143c8e6ebd91af7cf4d96ccee8e07473c962cd",
+                      "file_size_bytes":  198629
+                  },
+                  {
+                      "path":  "data/splits/duplicate_safe_v1/train_indices.csv",
+                      "sha256":  "6da3155e6091c128df6939032e69b84301148103e82c140f7e11768be3354f4f",
+                      "file_size_bytes":  397044
+                  },
+                  {
+                      "path":  "data/splits/duplicate_safe_v2/manifest.json",
+                      "sha256":  "b044040ae4d8d584855d2a96773fc41cfc2b8b390f9ddcf1efc15597480dfb80",
+                      "file_size_bytes":  2975
+                  },
+                  {
+                      "path":  "data/splits/duplicate_safe_v2/test_indices.csv",
+                      "sha256":  "4ff4f10a1a6ebf6f0259cf6d3c9cef3e605a80b8bebf9e0de54f246eb313f011",
+                      "file_size_bytes":  198382
+                  },
+                  {
+                      "path":  "data/splits/duplicate_safe_v2/train_indices.csv",
+                      "sha256":  "8a82a33718a77f5d974738ea8298611aca2a7bb804604f777f4eeb0cfc666bf6",
+                      "file_size_bytes":  396926
+                  },
+                  {
+                      "path":  "data/splits/test_indices.csv",
+                      "sha256":  "08e65ee7ca7242fcda1f20d13656d77ca9125bc6f8c707a32a8585a1d0c12490",
+                      "file_size_bytes":  107911
+                  },
+                  {
+                      "path":  "data/splits/train_indices.csv",
+                      "sha256":  "1dcabb1610436d25a04dd7e8682727df868b4c9621a10bbc718a2132e53bd5fd",
+                      "file_size_bytes":  251707
+                  },
+                  {
+                      "path":  "ml/saved_models/.gitkeep",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file_size_bytes":  0
+                  },
+                  {
+                      "path":  "ml/saved_models/decision_tree_model.joblib",
+                      "sha256":  "778e274fdeca64a01698e672e34c252a455684ddda5041f7eb8ef7ab7699a99b",
+                      "file_size_bytes":  95380
+                  },
+                  {
+                      "path":  "ml/saved_models/duplicate_safe_v2/selected_model.joblib",
+                      "sha256":  "3ae117a25ac7039e5378a1a8d10a8f627456abca54204d1fe83501701b77bab2",
+                      "file_size_bytes":  19018731
+                  },
+                  {
+                      "path":  "ml/saved_models/knn_model.joblib",
+                      "sha256":  "a6530f0568bb2c32ac6895b8e885efa8e8febec5eeae60663e433f21ccd523e7",
+                      "file_size_bytes":  6940332
+                  },
+                  {
+                      "path":  "ml/saved_models/naive_bayes_model.joblib",
+                      "sha256":  "f3382d01c950278c1807110a0bf98bb822ecbe324e11f50ec2205a37ade059e2",
+                      "file_size_bytes":  9490
+                  },
+                  {
+                      "path":  "ml/saved_models/six_model_run/decision_tree_model.joblib",
+                      "sha256":  "10e3d25f16cbf444dfc5a0a8b441609f38ae063342bf44d2ae9fc48e9abf34a9",
+                      "file_size_bytes":  95380
+                  },
+                  {
+                      "path":  "ml/saved_models/six_model_run/knn_model.joblib",
+                      "sha256":  "ccddfd8252c57331bea75121f50559cf6084204ea2cf09a5b1e84cda48994cb2",
+                      "file_size_bytes":  6940332
+                  },
+                  {
+                      "path":  "ml/saved_models/six_model_run/mlp_model.joblib",
+                      "sha256":  "6b06e96efff7ee05b51e4ed49260b349cc3aff9a59391c9d31f2b80971ce4c3e",
+                      "file_size_bytes":  124234
+                  },
+                  {
+                      "path":  "ml/saved_models/six_model_run/naive_bayes_model.joblib",
+                      "sha256":  "e2e1313ba063f45a18f8ba7f32ac6c1a0aa93e73b749864591e13068dc7bbd81",
+                      "file_size_bytes":  9490
+                  },
+                  {
+                      "path":  "ml/saved_models/six_model_run/random_forest_model.joblib",
+                      "sha256":  "6efc2111ed5271f0a57975bcc550513471261120b2b28a22851011692d28c53c",
+                      "file_size_bytes":  22892907
+                  },
+                  {
+                      "path":  "ml/saved_models/six_model_run/svm_model.joblib",
+                      "sha256":  "e7a18ed7fa7bc5b01765ef659592bb0440819912a54fa097eefcd0d491933685",
+                      "file_size_bytes":  7974
+                  },
+                  {
+                      "path":  "ml/saved_models/svm_model.joblib",
+                      "sha256":  "bb01663a1d2423e53076451f2e33aa6817986f90e40e14d6b7cd5875a20f01ae",
+                      "file_size_bytes":  7974
+                  },
+                  {
+                      "path":  "reports/.gitkeep",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file_size_bytes":  0
+                  },
+                  {
+                      "path":  "reports/dataset_analysis/column_summary.csv",
+                      "sha256":  "4afbc7c378db4261cdcfab406d9017b71090ab46f4108f1712a3c5b2d76e161c",
+                      "file_size_bytes":  463
+                  },
+                  {
+                      "path":  "reports/dataset_analysis/dataset_inspection.md",
+                      "sha256":  "3286b9f98d55f94b05d7e14839a9313ef302f8bfbb8b98bd510e7e7d424bd79b",
+                      "file_size_bytes":  2799
+                  },
+                  {
+                      "path":  "reports/dataset_analysis/target_distribution.csv",
+                      "sha256":  "3f8a4e84f3ebeb0150f78b0162522fd3ff589f315fa870e45626cca5b6726e53",
+                      "file_size_bytes":  51
+                  },
+                  {
+                      "path":  "reports/deployment/deployment_report.md",
+                      "sha256":  "d7b7d5c026b40fa12e0a6c31f82d3ab2d970e422ea6017cfa3b93ed8f8a77fc9",
+                      "file_size_bytes":  6169
+                  },
+                  {
+                      "path":  "reports/eda/age_distribution.svg",
+                      "sha256":  "3123d40b55d685f230f7917142d6525417534ad9265c495264d91ecabe652c13",
+                      "file_size_bytes":  4590
+                  },
+                  {
+                      "path":  "reports/eda/eda_report.md",
+                      "sha256":  "335ce84eaa50e68ebc6df53376b5c3264ea7190ca77e6abdf4100b1d35e93496",
+                      "file_size_bytes":  6188
+                  },
+                  {
+                      "path":  "reports/eda/job_subscription_rate.svg",
+                      "sha256":  "7ac65cf502eec73f1306211a83377b42e3326a5450304c12d7889c87ae17a1e3",
+                      "file_size_bytes":  6558
+                  },
+                  {
+                      "path":  "reports/eda/month_subscription_rate.svg",
+                      "sha256":  "b98f1ac399cf0df708dc7247c25ba5fcbd9fda996b7e9c801083083047b87f90",
+                      "file_size_bytes":  5672
+                  },
+                  {
+                      "path":  "reports/eda/numeric_correlation_heatmap.svg",
+                      "sha256":  "937065270a35f3d18205fa01f5a7aa6d7aa35cb88aaac9a5320d873be9d717b6",
+                      "file_size_bytes":  26335
+                  },
+                  {
+                      "path":  "reports/eda/target_distribution.svg",
+                      "sha256":  "29d35dbfc248bbd3fafd9fcf2c9a8183e302c4b5b349dbdf81128107dd7ffa24",
+                      "file_size_bytes":  2181
+                  },
+                  {
+                      "path":  "reports/model_evaluation/classification_reports.csv",
+                      "sha256":  "77477531c886c125652bd1ddedd5bbf2282a87e036c38098de6019528c0a9a98",
+                      "file_size_bytes":  1260
+                  },
+                  {
+                      "path":  "reports/model_evaluation/decision_tree_confusion_matrix.csv",
+                      "sha256":  "bf76cad982c1d46641b02665cc4d92159087b2107b555915d9a1e591acb9d77e",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/decision_tree_confusion_matrix.png",
+                      "sha256":  "d7b34f965897367e04e42435b295fa66031386d581e05bb8dd03185ebfffee14",
+                      "file_size_bytes":  36569
+                  },
+                  {
+                      "path":  "reports/model_evaluation/duplicate_safe_v2/classification_report.json",
+                      "sha256":  "427acc1d290399d4b9f1ad121aacd64e13bcd2645e58132cad04206448475448",
+                      "file_size_bytes":  658
+                  },
+                  {
+                      "path":  "reports/model_evaluation/duplicate_safe_v2/confusion_matrix.csv",
+                      "sha256":  "bf7e167fe81ce4363ecb27c428ca460140b8e41d393104c2af939a78a0e5cb20",
+                      "file_size_bytes":  71
+                  },
+                  {
+                      "path":  "reports/model_evaluation/duplicate_safe_v2/precision_recall_curve.png",
+                      "sha256":  "b997fc13c7ca321b12e1cf147da7ebd75b4995bae5733b5ae3891cbbecef14e3",
+                      "file_size_bytes":  47618
+                  },
+                  {
+                      "path":  "reports/model_evaluation/duplicate_safe_v2/roc_curve.png",
+                      "sha256":  "107f365bdb6938cce9cf83b5a2fae208162d1e368c53dadb9965fe61f45e3ac5",
+                      "file_size_bytes":  58296
+                  },
+                  {
+                      "path":  "reports/model_evaluation/duplicate_safe_v2/test_metrics.json",
+                      "sha256":  "6c8d6231c1c4f9d0b914be8fabacb6d373031aa3ca3d24346056e71502740337",
+                      "file_size_bytes":  283
+                  },
+                  {
+                      "path":  "reports/model_evaluation/evaluation_report.md",
+                      "sha256":  "ae3482e7d3a7704740e0c14f51524015262a5e31f2a5e1a88103ada689ad2e99",
+                      "file_size_bytes":  3060
+                  },
+                  {
+                      "path":  "reports/model_evaluation/knn_confusion_matrix.csv",
+                      "sha256":  "9bc679fc043bed8f0958a0ed48942a062ed41927142a43ee501be482b65eee04",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/knn_confusion_matrix.png",
+                      "sha256":  "72e031fa60f4012258958766a5f3e750f1b138771cda1a9aa7002c6b61ec15bf",
+                      "file_size_bytes":  33734
+                  },
+                  {
+                      "path":  "reports/model_evaluation/model_metrics_comparison.png",
+                      "sha256":  "4f09adcb20e2264c23f7398087d7518783745004e82d9d0c4e6336455badea45",
+                      "file_size_bytes":  61341
+                  },
+                  {
+                      "path":  "reports/model_evaluation/naive_bayes_confusion_matrix.csv",
+                      "sha256":  "59be11851a0bf1da8ef1caf088247ee6786fb384194861da5c8fdc6cefb33374",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/naive_bayes_confusion_matrix.png",
+                      "sha256":  "c9180f5747bcce174d2079c80177df9d4f1ccb7ab31ce0380396d08059a0c672",
+                      "file_size_bytes":  35178
+                  },
+                  {
+                      "path":  "reports/model_evaluation/precision_recall_comparison.png",
+                      "sha256":  "3b674def91865b66bab02933d88fcf001456df6e846551939e922d5535b832d0",
+                      "file_size_bytes":  137693
+                  },
+                  {
+                      "path":  "reports/model_evaluation/roc_curve_comparison.png",
+                      "sha256":  "bf7146dff0facd11c64cfe42a881edad2862d689253416ea68601f9132e139e8",
+                      "file_size_bytes":  149603
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/classification_reports.csv",
+                      "sha256":  "53ac4213f9adae8c809db85ce29b0eeff1aee711096bd5a7f32bfdebe4da5c79",
+                      "file_size_bytes":  1911
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/decision_tree_confusion_matrix.csv",
+                      "sha256":  "bf76cad982c1d46641b02665cc4d92159087b2107b555915d9a1e591acb9d77e",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/decision_tree_confusion_matrix.png",
+                      "sha256":  "d7b34f965897367e04e42435b295fa66031386d581e05bb8dd03185ebfffee14",
+                      "file_size_bytes":  36569
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/evaluation_report.md",
+                      "sha256":  "2aa620e9ac31f3a066dcef72e39516d3cd09ec0d585b495acd84fbb5a669fc3c",
+                      "file_size_bytes":  3449
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/knn_confusion_matrix.csv",
+                      "sha256":  "9bc679fc043bed8f0958a0ed48942a062ed41927142a43ee501be482b65eee04",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/knn_confusion_matrix.png",
+                      "sha256":  "72e031fa60f4012258958766a5f3e750f1b138771cda1a9aa7002c6b61ec15bf",
+                      "file_size_bytes":  33734
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/mlp_confusion_matrix.csv",
+                      "sha256":  "110178efa3eec9c8cd00845850c74cc9e0d02dcbffb915c5305bb09df5d07722",
+                      "file_size_bytes":  53
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/mlp_confusion_matrix.png",
+                      "sha256":  "a7a49c179e7ed28ce82cfe397ad5c50ae9947f7a660f3ba7619964b7129a42d9",
+                      "file_size_bytes":  35005
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/model_metrics_comparison.png",
+                      "sha256":  "776a698363bdf6cbcf84120e78bc39edd2c415afeb074f7f2638738a7828d566",
+                      "file_size_bytes":  73358
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/naive_bayes_confusion_matrix.csv",
+                      "sha256":  "59be11851a0bf1da8ef1caf088247ee6786fb384194861da5c8fdc6cefb33374",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/naive_bayes_confusion_matrix.png",
+                      "sha256":  "c9180f5747bcce174d2079c80177df9d4f1ccb7ab31ce0380396d08059a0c672",
+                      "file_size_bytes":  35178
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/precision_recall_comparison.png",
+                      "sha256":  "3a47a91d3d85798bc8cbd348d2965a891923d65b47d3fa56c597ce7680ba9623",
+                      "file_size_bytes":  176152
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/random_forest_confusion_matrix.csv",
+                      "sha256":  "583ec858013d7e46898c5daf7e254a66f64a3b0ee104918b374321fef4052b5f",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/random_forest_confusion_matrix.png",
+                      "sha256":  "efdaeae3e72fb389e99652569e53c8d236195640a69e91d0652face38e543001",
+                      "file_size_bytes":  33010
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/roc_curve_comparison.png",
+                      "sha256":  "64ef120d9c41e15d62cfcd41359f124773f76cb10552ea9efede9a7602956263",
+                      "file_size_bytes":  180698
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/svm_confusion_matrix.csv",
+                      "sha256":  "ac918a5e55f03cf92bdab5fde1f2e87d9919eec3279ead4d6a8427f2bb2ee53a",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/svm_confusion_matrix.png",
+                      "sha256":  "622064587ebefa388021754b8fb0ad85de8497b1fd640690e46a262839cff6ce",
+                      "file_size_bytes":  35850
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/test_dataset_summary.csv",
+                      "sha256":  "6fb1903baf363cbd880e7f8fbbbf10f59e4877cc569ef3465dd3a1a6b34ac169",
+                      "file_size_bytes":  90
+                  },
+                  {
+                      "path":  "reports/model_evaluation/six_model_run/test_metrics_comparison.csv",
+                      "sha256":  "f480c7a760ffe422055cc7201f29abdcf3374bee1e4f8f52404b3b0a8561f6ff",
+                      "file_size_bytes":  1137
+                  },
+                  {
+                      "path":  "reports/model_evaluation/svm_confusion_matrix.csv",
+                      "sha256":  "ac918a5e55f03cf92bdab5fde1f2e87d9919eec3279ead4d6a8427f2bb2ee53a",
+                      "file_size_bytes":  52
+                  },
+                  {
+                      "path":  "reports/model_evaluation/svm_confusion_matrix.png",
+                      "sha256":  "622064587ebefa388021754b8fb0ad85de8497b1fd640690e46a262839cff6ce",
+                      "file_size_bytes":  35850
+                  },
+                  {
+                      "path":  "reports/model_evaluation/test_dataset_summary.csv",
+                      "sha256":  "6fb1903baf363cbd880e7f8fbbbf10f59e4877cc569ef3465dd3a1a6b34ac169",
+                      "file_size_bytes":  90
+                  },
+                  {
+                      "path":  "reports/model_evaluation/test_metrics_comparison.csv",
+                      "sha256":  "754da23df8375b10a83e242a18d8f866e10f0e60125d9ac77f2fd0bf72e68b53",
+                      "file_size_bytes":  790
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/best_hyperparameters.json",
+                      "sha256":  "24e97705abfd22812fa8028224d757f75ad2775dbb248bae025ac2b04dbddccd",
+                      "file_size_bytes":  1685
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/cv_results.csv",
+                      "sha256":  "3e5d18edd93600e54c912106c4f05b610345161b7e1ff0bcf1b4c81614aa0ac8",
+                      "file_size_bytes":  19126
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/fold_level_metrics.csv",
+                      "sha256":  "0d3dc2d536771a6ffe3e05ce6058cb7e8cae16e84f860e9a1745633db9b1a700",
+                      "file_size_bytes":  6292
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/model_comparison_summary.csv",
+                      "sha256":  "9ffd19a2a313887976c6c10c2756b6a98daeeafc122bcd87e8084dc819da6639",
+                      "file_size_bytes":  2048
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/training_configuration.json",
+                      "sha256":  "e6c3bb53d9dcc6a6c5570ebeb387c98fc50d12d79531e09b25b05bec859d07c5",
+                      "file_size_bytes":  14911
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/training_report.md",
+                      "sha256":  "6f61cae6c475c3ed3813c5add00180b5290d0be28ba9676c009895b9bddfb4ea",
+                      "file_size_bytes":  1825
+                  },
+                  {
+                      "path":  "reports/model_training/duplicate_safe_v2/warnings.json",
+                      "sha256":  "31d79577ee0c2d5aa3e7dd96713d26c0554e7f1e7e98b24a1adfe03714d173c3",
+                      "file_size_bytes":  6691
+                  },
+                  {
+                      "path":  "reports/model_training/hyperparameter_results.csv",
+                      "sha256":  "eab44aa0765ee72c282b086df92f8702e36eabaa51529f49516221b70e4e6f23",
+                      "file_size_bytes":  3530
+                  },
+                  {
+                      "path":  "reports/model_training/model_comparison_cv.csv",
+                      "sha256":  "4c97a61ff0e1d022bbff42693ee3129bfb2f2bd087f50c42b11b2c3fe8a3b702",
+                      "file_size_bytes":  522
+                  },
+                  {
+                      "path":  "reports/model_training/model_training_report.md",
+                      "sha256":  "efc68874fdf3793db492731dae899b241f8301feb065e9a2a4968cbc83f6c7f1",
+                      "file_size_bytes":  6543
+                  },
+                  {
+                      "path":  "reports/model_training/six_model_run/hyperparameter_results.csv",
+                      "sha256":  "71e09e4402a54a0c7cfa1689e020d51ff83a66dfe8a0c9e062c8feac60fde9c4",
+                      "file_size_bytes":  6502
+                  },
+                  {
+                      "path":  "reports/model_training/six_model_run/model_comparison_cv.csv",
+                      "sha256":  "f25cd90e20e6f4df6a0d7178eb37b471fac4f07b919664a311d9e916656203f5",
+                      "file_size_bytes":  808
+                  },
+                  {
+                      "path":  "reports/model_training/six_model_run/model_training_report.md",
+                      "sha256":  "e59373ad19ab36a6839ae58899b4ce7c375c942aea4d88babb1667dd65652cb4",
+                      "file_size_bytes":  8708
+                  },
+                  {
+                      "path":  "reports/preprocessing/encoding_summary.csv",
+                      "sha256":  "7aa22f7268e82b676da4db734ccbf8b056423e2a18601dfed6814190b85265b3",
+                      "file_size_bytes":  2767
+                  },
+                  {
+                      "path":  "reports/preprocessing/preprocessing_report.md",
+                      "sha256":  "6c90c3c844a58df266b51cc7e50009bc45f591d61420f5d643559ce4923ca130",
+                      "file_size_bytes":  3702
+                  },
+                  {
+                      "path":  "reports/preprocessing/scaling_parameters.csv",
+                      "sha256":  "4933d55293f328ef81907af24e9d9573ed13891e6529c93326a7b4767f818cf1",
+                      "file_size_bytes":  1335
+                  },
+                  {
+                      "path":  "reports/splitting/cross_validation_folds.csv",
+                      "sha256":  "a433af6faa4bf3291ca33ec27dde193312fab7ab7231a05066fdba8c65a2a4a0",
+                      "file_size_bytes":  309376
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v1/cross_validation_fold_summary.csv",
+                      "sha256":  "40bc8ffe01fb2327aa899292cd034b1f063ed0f948a7fad93e2d7cdcb4e35b93",
+                      "file_size_bytes":  323
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v1/cross_validation_folds.csv",
+                      "sha256":  "f661bcb2a1164bb6afa509cc8386d2ab50feecb197411a7d1187b9f104f05ccd",
+                      "file_size_bytes":  605627
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v1/grid_search_cv_splits.json",
+                      "sha256":  "9fbe591bc054312e7576324ab92d3d81e524817d0f80dc54ea20382f633d25e3",
+                      "file_size_bytes":  4301897
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v1/manifest.json",
+                      "sha256":  "f514c9b03fe69bdf5e92bae0de6283ee30e5ec48d74ac053a2d668ea29240840",
+                      "file_size_bytes":  3353
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v1/split_summary.md",
+                      "sha256":  "be5c11f2463d51b04e68b65e05196ae3f02cb7726ce60cd7c6fc40cb38ffce6f",
+                      "file_size_bytes":  931
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v1/train_test_distribution.csv",
+                      "sha256":  "52b8efed84b1a261edd0df0b59dbb057040e1a7001a3ae53cf0b75a194ee0878",
+                      "file_size_bytes":  169
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v2/cross_validation_fold_summary.csv",
+                      "sha256":  "b154b3c1348b98d212226d449d6fcd2f2d30f4e172940d1a2c2041807d15a3ad",
+                      "file_size_bytes":  324
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v2/cross_validation_folds.csv",
+                      "sha256":  "080ee5f2fb148efc269b1c8471506bd22943b0dcab839021107c52bd38c1fe39",
+                      "file_size_bytes":  605517
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v2/grid_search_cv_splits.json",
+                      "sha256":  "9a387cda150b4f7cdc4f3a47f92a0c76751e63ba679f8deb6ce80780fc63b703",
+                      "file_size_bytes":  4302378
+                  },
+                  {
+                      "path":  "reports/splitting/duplicate_safe_v2/manifest.json",
+                      "sha256":  "b044040ae4d8d584855d2a96773fc41cfc2b8b390f9ddcf1efc15597480dfb80",
+                      "file_size_bytes":  2975
+                  },
+                  {
+                      "path":  "reports/splitting/split_summary.md",
+                      "sha256":  "4fd5bb05850f5157ce26a0377010bf14f198582a966f7a2cc25ec8ad1b567fe2",
+                      "file_size_bytes":  3810
+                  },
+                  {
+                      "path":  "reports/splitting/train_test_distribution.csv",
+                      "sha256":  "860b506f4e34907f1bc4c50b509412efcd466778160efac007b3feb7fc625242",
+                      "file_size_bytes":  275
+                  },
+                  {
+                      "path":  "reports/statistical_summary/categorical_summary.csv",
+                      "sha256":  "144ec1089809d80ae64241a0cb52128ef107a21c69234b4353fb1a36991e4c21",
+                      "file_size_bytes":  509
+                  },
+                  {
+                      "path":  "reports/statistical_summary/numeric_summary.csv",
+                      "sha256":  "0e07c045c4538b450f9d94f61832e9cbb05cee38b5d76b627134f6def8dd0fe3",
+                      "file_size_bytes":  892
+                  },
+                  {
+                      "path":  "reports/statistical_summary/statistical_summary.md",
+                      "sha256":  "fa199e37fa7a7f4ed15e0dda492306b6055e6d5fee4f48a015fc65ec1904024b",
+                      "file_size_bytes":  4691
+                  }
+              ]
+}

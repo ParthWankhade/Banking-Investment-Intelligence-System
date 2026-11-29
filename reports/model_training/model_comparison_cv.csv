@@ -1,0 +1,5 @@
+model,best_cv_f1,cv_std_f1,best_parameters,scoring,cv_folds,training_records,elapsed_seconds
+Support Vector Machine (LinearSVC),0.45404442,0.00961646,{'C': 10.0},f1,5,28832,5.83
+Decision Tree,0.43066530,0.01185764,"{'criterion': 'entropy', 'max_depth': 12, 'min_samples_leaf': 5, 'min_samples_split': 2}",f1,5,28832,55.59
+K-Nearest Neighbors,0.38053803,0.01011895,"{'n_neighbors': 5, 'p': 1, 'weights': 'uniform'}",f1,5,28832,104.88
+Gaussian Naive Bayes,0.41839442,0.01451528,{'var_smoothing': 1e-07},f1,5,28832,3.14

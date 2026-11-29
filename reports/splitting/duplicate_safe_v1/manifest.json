@@ -1,0 +1,131 @@
+{
+  "experiment_version": "v1",
+  "source_path": "data/raw/01_original_dataset.csv",
+  "source_sha256": "5797716d254c8259177486baf6b0695df48c2fa8e33bda4c40c2fbf5cf34e475",
+  "source_rows": 41188,
+  "random_seed": 42,
+  "train_test_method": "StratifiedGroupKFold",
+  "train_test_parameters": {
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "cv_method": "StratifiedGroupKFold",
+  "cv_parameters": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "grouping": "identical feature columns; y excluded from group key",
+  "feature_columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "target_column": "y",
+  "train_rows": 27458,
+  "test_rows": 13730,
+  "train_class_distribution": {
+    "partition": "train",
+    "records": 27458,
+    "no": 24365,
+    "yes": 3093,
+    "no_percent": 88.7355233447447,
+    "yes_percent": 11.264476655255299
+  },
+  "test_class_distribution": {
+    "partition": "test",
+    "records": 13730,
+    "no": 12183,
+    "yes": 1547,
+    "no_percent": 88.73270211216314,
+    "yes_percent": 11.267297887836854
+  },
+  "cv_fold_summary": [
+    {
+      "fold": 1,
+      "validation_records": 5491,
+      "no": 4873,
+      "yes": 618,
+      "no_percent": 88.7452194500091,
+      "yes_percent": 11.254780549990894
+    },
+    {
+      "fold": 2,
+      "validation_records": 5491,
+      "no": 4873,
+      "yes": 618,
+      "no_percent": 88.7452194500091,
+      "yes_percent": 11.254780549990894
+    },
+    {
+      "fold": 3,
+      "validation_records": 5492,
+      "no": 4873,
+      "yes": 619,
+      "no_percent": 88.72906045156591,
+      "yes_percent": 11.270939548434086
+    },
+    {
+      "fold": 4,
+      "validation_records": 5492,
+      "no": 4873,
+      "yes": 619,
+      "no_percent": 88.72906045156591,
+      "yes_percent": 11.270939548434086
+    },
+    {
+      "fold": 5,
+      "validation_records": 5492,
+      "no": 4873,
+      "yes": 619,
+      "no_percent": 88.72906045156591,
+      "yes_percent": 11.270939548434086
+    }
+  ],
+  "duplicate_analysis": {
+    "total_rows": 41188,
+    "exact_duplicate_extra_occurrences": 12,
+    "exact_duplicate_distinct_groups": 12,
+    "feature_duplicate_extra_occurrences": 12,
+    "feature_duplicate_distinct_groups": 12,
+    "feature_duplicate_rows": 24,
+    "identical_feature_conflicting_target_groups": 0
+  },
+  "validation": {
+    "every_row_exactly_once": true,
+    "no_duplicate_group_train_test": true,
+    "target_not_in_features": true,
+    "cv_training_validation_disjoint": true,
+    "cv_indices_valid": true,
+    "cv_every_training_row_one_validation_fold": true,
+    "no_duplicate_group_cross_cv": true
+  },
+  "group_leakage": {
+    "train_test_crossing_groups": 0,
+    "cv_crossing_groups": 0
+  },
+  "grid_search_cv_consistency": {
+    "fold_indices_materialized_once": true,
+    "fold_indices_passed_to_grid_search_cv": "cv_splits",
+    "saved_fold_assignments_match_cv_splits": true
+  },
+  "sklearn_version": "1.9.1"
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="500" viewBox="0 0 940 500" role="img" aria-labelledby="title desc">
+<title id="title">Subscription Rate by Month</title>
+<desc id="desc">Percent of customers with y=yes by campaign contact month, in chronological order.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470.0" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Subscription Rate by Month</text>
+<line x1="75" y1="395.00" x2="905" y2="395.00" stroke="#d9dee7"/>
+<text x="65" y="399.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">0%</text>
+<line x1="75" y1="340.00" x2="905" y2="340.00" stroke="#d9dee7"/>
+<text x="65" y="344.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">10%</text>
+<line x1="75" y1="285.00" x2="905" y2="285.00" stroke="#d9dee7"/>
+<text x="65" y="289.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">20%</text>
+<line x1="75" y1="230.00" x2="905" y2="230.00" stroke="#d9dee7"/>
+<text x="65" y="234.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">30%</text>
+<line x1="75" y1="175.00" x2="905" y2="175.00" stroke="#d9dee7"/>
+<text x="65" y="179.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">40%</text>
+<line x1="75" y1="120.00" x2="905" y2="120.00" stroke="#d9dee7"/>
+<text x="65" y="124.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">50%</text>
+<line x1="75" y1="65.00" x2="905" y2="65.00" stroke="#d9dee7"/>
+<text x="65" y="69.00" text-anchor="end" font-family="Arial,sans-serif" font-size="11">60%</text>
+<rect class="bar" data-category="mar" data-value="0.505494505495" data-count="546" data-yes="276" x="90.77" y="116.98" width="51.46" height="278.02" fill="#2a9d8f"/>
+<text x="116.50" y="109.98" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">50.55%</text>
+<text x="116.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">mar</text>
+<rect class="bar" data-category="apr" data-value="0.204787234043" data-count="2632" data-yes="539" x="173.77" y="282.37" width="51.46" height="112.63" fill="#2a9d8f"/>
+<text x="199.50" y="275.37" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">20.48%</text>
+<text x="199.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">apr</text>
+<rect class="bar" data-category="may" data-value="0.064347447164" data-count="13769" data-yes="886" x="256.77" y="359.61" width="51.46" height="35.39" fill="#2a9d8f"/>
+<text x="282.50" y="352.61" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">6.43%</text>
+<text x="282.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">may</text>
+<rect class="bar" data-category="jun" data-value="0.105114704776" data-count="5318" data-yes="559" x="339.77" y="337.19" width="51.46" height="57.81" fill="#2a9d8f"/>
+<text x="365.50" y="330.19" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">10.51%</text>
+<text x="365.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">jun</text>
+<rect class="bar" data-category="jul" data-value="0.090465570114" data-count="7174" data-yes="649" x="422.77" y="345.24" width="51.46" height="49.76" fill="#2a9d8f"/>
+<text x="448.50" y="338.24" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">9.05%</text>
+<text x="448.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">jul</text>
+<rect class="bar" data-category="aug" data-value="0.106021366138" data-count="6178" data-yes="655" x="505.77" y="336.69" width="51.46" height="58.31" fill="#2a9d8f"/>
+<text x="531.50" y="329.69" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">10.60%</text>
+<text x="531.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">aug</text>
+<rect class="bar" data-category="sep" data-value="0.449122807018" data-count="570" data-yes="256" x="588.77" y="147.98" width="51.46" height="247.02" fill="#2a9d8f"/>
+<text x="614.50" y="140.98" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">44.91%</text>
+<text x="614.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">sep</text>
+<rect class="bar" data-category="oct" data-value="0.438718662953" data-count="718" data-yes="315" x="671.77" y="153.70" width="51.46" height="241.30" fill="#2a9d8f"/>
+<text x="697.50" y="146.70" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">43.87%</text>
+<text x="697.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">oct</text>
+<rect class="bar" data-category="nov" data-value="0.101438673494" data-count="4101" data-yes="416" x="754.77" y="339.21" width="51.46" height="55.79" fill="#2a9d8f"/>
+<text x="780.50" y="332.21" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">10.14%</text>
+<text x="780.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">nov</text>
+<rect class="bar" data-category="dec" data-value="0.489010989011" data-count="182" data-yes="89" x="837.77" y="126.04" width="51.46" height="268.96" fill="#2a9d8f"/>
+<text x="863.50" y="119.04" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">48.90%</text>
+<text x="863.50" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">dec</text>
+<line x1="75" y1="395" x2="905" y2="395" stroke="#333"/>
+<text x="490.0" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">Campaign contact month (chronological)</text>
+</svg>

@@ -1,0 +1,246 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 3932 >>
+stream
+BT
+/F1 9 Tf
+48 790 Td
+12 TL
+(Pre-deployment audit summary) Tj
+T*
+() Tj
+T*
+(Audit date: 2026-11-29 \(local machine time, Asia/Kolkata\)) Tj
+T*
+(Project: Banking & Investment Intelligence System \(BankMarketingPredictionSystem\)) Tj
+T*
+(Scope: read-only review and safe local application tests. No app logic, data, models, metrics,) Tj
+T*
+(security policy, or deployment configuration was changed.) Tj
+T*
+() Tj
+T*
+(Decision) Tj
+T*
+() Tj
+T*
+(Not ready for external/public deployment. The application is available locally \(HTTP 200\) and 18/18) Tj
+T*
+(registered Streamlit pages rendered under AppTest. Recommend a controlled local academic) Tj
+T*
+(demonstration only while addressing the runtime block and review items in the checklist. AppTest is) Tj
+T*
+(not browser visual/responsive testing.) Tj
+T*
+() Tj
+T*
+(Windows Application Control finding) Tj
+T*
+() Tj
+T*
+(Code Integrity Operational event 3077 at 2026-11-29 13:55:15 local time \(record 345962\) identifies) Tj
+T*
+(the blocked file as) Tj
+T*
+(C:\\Users\\parth\\AppData\\Local\\Python\\pythoncore-3.15-64\\Lib\\site-packages\\scipy\\special\\_special_ufuncs.cp315-win_amd64.pyd,) Tj
+T*
+(loaded by ...\\Python\\bin\\streamlit.exe. It reports requested signing level 2, validated level 1,) Tj
+T*
+(status 0xc0e90002, and policy name VerifiedAndReputableDesktop, GUID) Tj
+T*
+({0283ac0f-fff1-49ae-ada1-8a933130cad6}. Event 3033 for the same path corroborates the signing-level) Tj
+T*
+(failure. Microsoft documents this inbox policy as Smart App Control enforcement. AppLocker EXE/DLL) Tj
+T*
+(log had policy-applied information events \(8001\), not this block. This is not evidence of Defender) Tj
+T*
+(antivirus quarantine. CiTool -lp was attempted read-only but access was denied, so broader policy) Tj
+T*
+(enumeration was unavailable; the event itself is decisive for SAC on this block. A virtual) Tj
+T*
+(environment isolates packages but does not exempt native extensions from host Code Integrity policy;) Tj
+T*
+(another venv on the same machine can be blocked too.) Tj
+T*
+() Tj
+T*
+(Runtime and dependencies) Tj
+T*
+() Tj
+T*
+(The failing user runtime is Python 3.15.0 with SciPy 1.18.1 and a CPython 3.15 extension \(cp315\).) Tj
+T*
+(The extension was blocked by Windows policy; the event does not show a Python/SciPy ABI) Tj
+T*
+(incompatibility. SciPy 1.18.1 and scikit-learn 1.9.1 publish Python 3.15 wheel artifacts, so Python) Tj
+T*
+(3.15 can be viable when the exact interpreter/build, wheels and host policy are compatible. The) Tj
+T*
+(project?s own existing .venv is Python 3.13.17 with NumPy 2.5.5, SciPy 1.18.1, scikit-learn 1.9.1,) Tj
+T*
+(pandas 3.1.1, Streamlit 1.67.0, Altair 6.3.0, joblib 1.6.0 and matplotlib 3.11.2; it is the tested) Tj
+T*
+(project runtime. Its saved Model 1 pipeline metadata requires scikit-learn 1.9.1. Recommend Python) Tj
+T*
+(3.13.17 with the repository?s pinned versions as the stable deployment baseline for this project) Tj
+T*
+(because that exact environment has been exercised. A venv alone is not a policy workaround. Keep the) Tj
+T*
+(project?s pinned versions together; use an approved runtime and package provenance accepted by the) Tj
+T*
+(device?s Code Integrity policy. If Python 3.13 native modules are blocked too, ask the) Tj
+T*
+(administrator/security owner for an approved build/runtime rather than changing policy.) Tj
+T*
+() Tj
+T*
+(Test and model results) Tj
+T*
+() Tj
+T*
+(41 tests/checks passed \(23 project unittest tests, 11 Model 2 tests, 7 pytest-style checks run) Tj
+T*
+(directly without pytest\); 18 pages rendered. pytest CLI itself was unavailable. Interactive safe) Tj
+T*
+(form and synthetic bulk upload checks passed. Artifact/data inspection validated 106 manifest files) Tj
+T*
+(with zero mismatches and 33 saved chart files \(28 PNGs and 5 SVGs\); inventory also lists 8 dynamic) Tj
+T*
+(UI chart types. The manifest is a pre-existing baseline and does not cover all ignored) Tj
+T*
+(temporary/cache outputs.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3546 >>
+stream
+BT
+/F1 9 Tf
+48 790 Td
+12 TL
+() Tj
+T*
+(Model 1 \(41,188 rows; 11.27% positive\): selected Random Forest; 5-fold group-aware CV F1 0.4941 \(SD) Tj
+T*
+(0.0112\); held-out accuracy 0.8589, precision 0.4143, recall 0.6113, F1 0.4939, ROC AUC 0.8047,) Tj
+T*
+(average precision 0.4725. Confusion matrix TN 10,847; FP 1,336; FN 601; TP 945. Review operating) Tj
+T*
+(threshold, costs, calibration and fairness before operational decisions. The model score was not) Tj
+T*
+(validated as calibrated probability. Six candidate models include an MLP with 16 convergence) Tj
+T*
+(warnings at iteration limit.) Tj
+T*
+() Tj
+T*
+(Model 2: Lasso on 11 questionnaire features, train 338/test 85; RMSE 1.0579 and R≤ 0.4807; CV RMSE) Tj
+T*
+(1.0498 \(SD 0.0721\). Target is stated investment intention on a 1?7 response scale, not actual) Tj
+T*
+(investment behavior or probability. Source documentation discrepancy: supplied data has 423 records) Tj
+T*
+(while linked article reports 321, and BEH duplicates MUTUAL_FUNDS across every row despite the) Tj
+T*
+(dataset description calling BEH reverse coded. Exact RP/RA item wording and response anchors were) Tj
+T*
+(not verified; do not invent these in a user-facing interpretation.) Tj
+T*
+() Tj
+T*
+(Layer 3 is a rule-based combination of two separate models/populations, not a third trained model) Tj
+T*
+(and not linked-person evidence. Tested thresholds: <3 lower, 3?<5 middle, >=5 higher. Treat output) Tj
+T*
+(as illustrative, not a validated combined outcome.) Tj
+T*
+() Tj
+T*
+(Recommendation) Tj
+T*
+() Tj
+T*
+(1. Keep Windows protection enabled. Ask the device administrator/security owner to review the event) Tj
+T*
+(3077 and approved Python/SciPy package provenance. Do not disable or modify policy.) Tj
+T*
+(2. Use Python 3.13.17 and the repository?s pinned dependencies as the deployment baseline after) Tj
+T*
+(confirming the target machine accepts the native modules. Python 3.15 package compatibility is not) Tj
+T*
+(the cause shown in this event; policy acceptance is. If blocked, use an administrator-approved,) Tj
+T*
+(signed/recognized deployment build/runtime. A new venv by itself will not resolve host policy) Tj
+T*
+(enforcement.) Tj
+T*
+(3. Before release, complete browser layout/responsiveness, clean deployment,) Tj
+T*
+(fairness/calibration/external validity, model threshold, MLP convergence, source-data discrepancy,) Tj
+T*
+(and user-visible encoding review.) Tj
+T*
+() Tj
+T*
+(Evidence and citations) Tj
+T*
+() Tj
+T*
+(Detailed inventories and captured test logs are adjacent to this file. Microsoft references: [Inbox) Tj
+T*
+(App Control) Tj
+T*
+(policies]\(https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/operations/inbox-appcontrol-policies\),) Tj
+T*
+([event ID) Tj
+T*
+(explanations]\(https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/operations/event-id-explanations\),) Tj
+T*
+([Smart App Control) Tj
+T*
+(overview]\(https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/overview\).) Tj
+T*
+(Package release evidence: [SciPy 1.18.1]\(https://pypi.org/project/scipy/1.18.1/\), [scikit-learn) Tj
+T*
+(1.9.1]\(https://pypi.org/project/scikit-learn/1.9.1/\). Research context: [Mendeley) Tj
+T*
+(dataset]\(https://data.mendeley.com/datasets/5mwtm4d25g/1\), [linked) Tj
+T*
+(article]\(https://www.researchgate.net/publication/361556703_Do_Emotions_Desires_and_Habits_influence_mutual_fund_investing_A_study_using_the_Model_of_Goal-Directed_Behavior\).) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000004208 00000 n 
+0000004334 00000 n 
+0000007932 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+8058
+%%EOF

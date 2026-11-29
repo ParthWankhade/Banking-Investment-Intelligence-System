@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="819" height="854" viewBox="0 0 819 854" role="img" aria-labelledby="title desc">
+<title id="title">Pearson Correlation Heatmap</title>
+<desc id="desc">Pearson correlations among numeric fields; pdays is excluded because 999 is a sentinel rather than an elapsed-day value.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="409.5" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Pearson Correlation Heatmap</text>
+<text x="228.0" y="178" transform="rotate(-55 228.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">age</text>
+<text x="294.0" y="178" transform="rotate(-55 294.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">duration</text>
+<text x="360.0" y="178" transform="rotate(-55 360.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">campaign</text>
+<text x="426.0" y="178" transform="rotate(-55 426.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">previous</text>
+<text x="492.0" y="178" transform="rotate(-55 492.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">emp.var.rate</text>
+<text x="558.0" y="178" transform="rotate(-55 558.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">cons.price.idx</text>
+<text x="624.0" y="178" transform="rotate(-55 624.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">cons.conf.idx</text>
+<text x="690.0" y="178" transform="rotate(-55 690.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">euribor3m</text>
+<text x="756.0" y="178" transform="rotate(-55 756.0 178)" text-anchor="start" font-family="Arial,sans-serif" font-size="11">nr.employed</text>
+<text x="183" y="227.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">age</text>
+<rect class="cell" data-row="age" data-column="age" data-value="1.000000000000" x="195" y="190" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="228.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="age" data-column="duration" data-value="-0.000865705010" x="261" y="190" width="66" height="66" fill="#ffffff" stroke="#ffffff"/>
+<text x="294.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.00</text>
+<rect class="cell" data-row="age" data-column="campaign" data-value="0.004593580493" x="327" y="190" width="66" height="66" fill="#fffefe" stroke="#ffffff"/>
+<text x="360.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.00</text>
+<rect class="cell" data-row="age" data-column="previous" data-value="0.024364740936" x="393" y="190" width="66" height="66" fill="#fdfafa" stroke="#ffffff"/>
+<text x="426.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.02</text>
+<rect class="cell" data-row="age" data-column="emp.var.rate" data-value="-0.000370685467" x="459" y="190" width="66" height="66" fill="#ffffff" stroke="#ffffff"/>
+<text x="492.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.00</text>
+<rect class="cell" data-row="age" data-column="cons.price.idx" data-value="0.000856714971" x="525" y="190" width="66" height="66" fill="#ffffff" stroke="#ffffff"/>
+<text x="558.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.00</text>
+<rect class="cell" data-row="age" data-column="cons.conf.idx" data-value="0.129371614246" x="591" y="190" width="66" height="66" fill="#f7e5e5" stroke="#ffffff"/>
+<text x="624.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.13</text>
+<rect class="cell" data-row="age" data-column="euribor3m" data-value="0.010767429542" x="657" y="190" width="66" height="66" fill="#fefdfd" stroke="#ffffff"/>
+<text x="690.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.01</text>
+<rect class="cell" data-row="age" data-column="nr.employed" data-value="-0.017725131912" x="723" y="190" width="66" height="66" fill="#fbfcfe" stroke="#ffffff"/>
+<text x="756.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.02</text>
+<text x="183" y="293.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">duration</text>
+<rect class="cell" data-row="duration" data-column="age" data-value="-0.000865705010" x="195" y="256" width="66" height="66" fill="#ffffff" stroke="#ffffff"/>
+<text x="228.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.00</text>
+<rect class="cell" data-row="duration" data-column="duration" data-value="1.000000000000" x="261" y="256" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="294.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="duration" data-column="campaign" data-value="-0.071699226264" x="327" y="256" width="66" height="66" fill="#f1f4fa" stroke="#ffffff"/>
+<text x="360.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.07</text>
+<rect class="cell" data-row="duration" data-column="previous" data-value="0.020640350702" x="393" y="256" width="66" height="66" fill="#fefbfb" stroke="#ffffff"/>
+<text x="426.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.02</text>
+<rect class="cell" data-row="duration" data-column="emp.var.rate" data-value="-0.027967884489" x="459" y="256" width="66" height="66" fill="#f9fbfd" stroke="#ffffff"/>
+<text x="492.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.03</text>
+<rect class="cell" data-row="duration" data-column="cons.price.idx" data-value="0.005312267763" x="525" y="256" width="66" height="66" fill="#fffefe" stroke="#ffffff"/>
+<text x="558.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.01</text>
+<rect class="cell" data-row="duration" data-column="cons.conf.idx" data-value="-0.008172872814" x="591" y="256" width="66" height="66" fill="#fdfefe" stroke="#ffffff"/>
+<text x="624.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.01</text>
+<rect class="cell" data-row="duration" data-column="euribor3m" data-value="-0.032896655702" x="657" y="256" width="66" height="66" fill="#f8fafd" stroke="#ffffff"/>
+<text x="690.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.03</text>
+<rect class="cell" data-row="duration" data-column="nr.employed" data-value="-0.044703223162" x="723" y="256" width="66" height="66" fill="#f6f8fc" stroke="#ffffff"/>
+<text x="756.0" y="293.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.04</text>
+<text x="183" y="359.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">campaign</text>
+<rect class="cell" data-row="campaign" data-column="age" data-value="0.004593580493" x="195" y="322" width="66" height="66" fill="#fffefe" stroke="#ffffff"/>
+<text x="228.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.00</text>
+<rect class="cell" data-row="campaign" data-column="duration" data-value="-0.071699226264" x="261" y="322" width="66" height="66" fill="#f1f4fa" stroke="#ffffff"/>
+<text x="294.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.07</text>
+<rect class="cell" data-row="campaign" data-column="campaign" data-value="1.000000000000" x="327" y="322" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="360.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="campaign" data-column="previous" data-value="-0.079141472449" x="393" y="322" width="66" height="66" fill="#eff2fa" stroke="#ffffff"/>
+<text x="426.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.08</text>
+<rect class="cell" data-row="campaign" data-column="emp.var.rate" data-value="0.150753805558" x="459" y="322" width="66" height="66" fill="#f5e1e1" stroke="#ffffff"/>
+<text x="492.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.15</text>
+<rect class="cell" data-row="campaign" data-column="cons.price.idx" data-value="0.127835911609" x="525" y="322" width="66" height="66" fill="#f7e5e5" stroke="#ffffff"/>
+<text x="558.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.13</text>
+<rect class="cell" data-row="campaign" data-column="cons.conf.idx" data-value="-0.013733098742" x="591" y="322" width="66" height="66" fill="#fcfdfe" stroke="#ffffff"/>
+<text x="624.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.01</text>
+<rect class="cell" data-row="campaign" data-column="euribor3m" data-value="0.135132510804" x="657" y="322" width="66" height="66" fill="#f6e4e4" stroke="#ffffff"/>
+<text x="690.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.14</text>
+<rect class="cell" data-row="campaign" data-column="nr.employed" data-value="0.144094894845" x="723" y="322" width="66" height="66" fill="#f6e2e2" stroke="#ffffff"/>
+<text x="756.0" y="359.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.14</text>
+<text x="183" y="425.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">previous</text>
+<rect class="cell" data-row="previous" data-column="age" data-value="0.024364740936" x="195" y="388" width="66" height="66" fill="#fdfafa" stroke="#ffffff"/>
+<text x="228.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.02</text>
+<rect class="cell" data-row="previous" data-column="duration" data-value="0.020640350702" x="261" y="388" width="66" height="66" fill="#fefbfb" stroke="#ffffff"/>
+<text x="294.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.02</text>
+<rect class="cell" data-row="previous" data-column="campaign" data-value="-0.079141472449" x="327" y="388" width="66" height="66" fill="#eff2fa" stroke="#ffffff"/>
+<text x="360.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.08</text>
+<rect class="cell" data-row="previous" data-column="previous" data-value="1.000000000000" x="393" y="388" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="426.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="previous" data-column="emp.var.rate" data-value="-0.420489109413" x="459" y="388" width="66" height="66" fill="#abbce4" stroke="#ffffff"/>
+<text x="492.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.42</text>
+<rect class="cell" data-row="previous" data-column="cons.price.idx" data-value="-0.203129967450" x="525" y="388" width="66" height="66" fill="#d6def2" stroke="#ffffff"/>
+<text x="558.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.20</text>
+<rect class="cell" data-row="previous" data-column="cons.conf.idx" data-value="-0.050936350907" x="591" y="388" width="66" height="66" fill="#f5f7fc" stroke="#ffffff"/>
+<text x="624.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.05</text>
+<rect class="cell" data-row="previous" data-column="euribor3m" data-value="-0.454493653608" x="657" y="388" width="66" height="66" fill="#a4b6e1" stroke="#ffffff"/>
+<text x="690.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.45</text>
+<rect class="cell" data-row="previous" data-column="nr.employed" data-value="-0.501332929036" x="723" y="388" width="66" height="66" fill="#9bafde" stroke="#ffffff"/>
+<text x="756.0" y="425.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.50</text>
+<text x="183" y="491.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">emp.var.rate</text>
+<rect class="cell" data-row="emp.var.rate" data-column="age" data-value="-0.000370685467" x="195" y="454" width="66" height="66" fill="#ffffff" stroke="#ffffff"/>
+<text x="228.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.00</text>
+<rect class="cell" data-row="emp.var.rate" data-column="duration" data-value="-0.027967884489" x="261" y="454" width="66" height="66" fill="#f9fbfd" stroke="#ffffff"/>
+<text x="294.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.03</text>
+<rect class="cell" data-row="emp.var.rate" data-column="campaign" data-value="0.150753805558" x="327" y="454" width="66" height="66" fill="#f5e1e1" stroke="#ffffff"/>
+<text x="360.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.15</text>
+<rect class="cell" data-row="emp.var.rate" data-column="previous" data-value="-0.420489109413" x="393" y="454" width="66" height="66" fill="#abbce4" stroke="#ffffff"/>
+<text x="426.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.42</text>
+<rect class="cell" data-row="emp.var.rate" data-column="emp.var.rate" data-value="1.000000000000" x="459" y="454" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="492.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="emp.var.rate" data-column="cons.price.idx" data-value="0.775334170835" x="525" y="454" width="66" height="66" fill="#cd6464" stroke="#ffffff"/>
+<text x="558.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.78</text>
+<rect class="cell" data-row="emp.var.rate" data-column="cons.conf.idx" data-value="0.196041268132" x="591" y="454" width="66" height="66" fill="#f2d8d8" stroke="#ffffff"/>
+<text x="624.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.20</text>
+<rect class="cell" data-row="emp.var.rate" data-column="euribor3m" data-value="0.972244671152" x="657" y="454" width="66" height="66" fill="#c03d3d" stroke="#ffffff"/>
+<text x="690.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.97</text>
+<rect class="cell" data-row="emp.var.rate" data-column="nr.employed" data-value="0.906970101256" x="723" y="454" width="66" height="66" fill="#c44a4a" stroke="#ffffff"/>
+<text x="756.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.91</text>
+<text x="183" y="557.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">cons.price.idx</text>
+<rect class="cell" data-row="cons.price.idx" data-column="age" data-value="0.000856714971" x="195" y="520" width="66" height="66" fill="#ffffff" stroke="#ffffff"/>
+<text x="228.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.00</text>
+<rect class="cell" data-row="cons.price.idx" data-column="duration" data-value="0.005312267763" x="261" y="520" width="66" height="66" fill="#fffefe" stroke="#ffffff"/>
+<text x="294.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.01</text>
+<rect class="cell" data-row="cons.price.idx" data-column="campaign" data-value="0.127835911609" x="327" y="520" width="66" height="66" fill="#f7e5e5" stroke="#ffffff"/>
+<text x="360.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.13</text>
+<rect class="cell" data-row="cons.price.idx" data-column="previous" data-value="-0.203129967450" x="393" y="520" width="66" height="66" fill="#d6def2" stroke="#ffffff"/>
+<text x="426.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.20</text>
+<rect class="cell" data-row="cons.price.idx" data-column="emp.var.rate" data-value="0.775334170835" x="459" y="520" width="66" height="66" fill="#cd6464" stroke="#ffffff"/>
+<text x="492.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.78</text>
+<rect class="cell" data-row="cons.price.idx" data-column="cons.price.idx" data-value="1.000000000000" x="525" y="520" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="558.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="cons.price.idx" data-column="cons.conf.idx" data-value="0.058986181749" x="591" y="520" width="66" height="66" fill="#fbf3f3" stroke="#ffffff"/>
+<text x="624.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.06</text>
+<rect class="cell" data-row="cons.price.idx" data-column="euribor3m" data-value="0.688230107038" x="657" y="520" width="66" height="66" fill="#d27575" stroke="#ffffff"/>
+<text x="690.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.69</text>
+<rect class="cell" data-row="cons.price.idx" data-column="nr.employed" data-value="0.522033977013" x="723" y="520" width="66" height="66" fill="#dd9797" stroke="#ffffff"/>
+<text x="756.0" y="557.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.52</text>
+<text x="183" y="623.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">cons.conf.idx</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="age" data-value="0.129371614246" x="195" y="586" width="66" height="66" fill="#f7e5e5" stroke="#ffffff"/>
+<text x="228.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.13</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="duration" data-value="-0.008172872814" x="261" y="586" width="66" height="66" fill="#fdfefe" stroke="#ffffff"/>
+<text x="294.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.01</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="campaign" data-value="-0.013733098742" x="327" y="586" width="66" height="66" fill="#fcfdfe" stroke="#ffffff"/>
+<text x="360.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.01</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="previous" data-value="-0.050936350907" x="393" y="586" width="66" height="66" fill="#f5f7fc" stroke="#ffffff"/>
+<text x="426.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.05</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="emp.var.rate" data-value="0.196041268132" x="459" y="586" width="66" height="66" fill="#f2d8d8" stroke="#ffffff"/>
+<text x="492.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.20</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="cons.price.idx" data-value="0.058986181749" x="525" y="586" width="66" height="66" fill="#fbf3f3" stroke="#ffffff"/>
+<text x="558.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.06</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="cons.conf.idx" data-value="1.000000000000" x="591" y="586" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="624.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="euribor3m" data-value="0.277686219664" x="657" y="586" width="66" height="66" fill="#edc7c7" stroke="#ffffff"/>
+<text x="690.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.28</text>
+<rect class="cell" data-row="cons.conf.idx" data-column="nr.employed" data-value="0.100513431838" x="723" y="586" width="66" height="66" fill="#f8ebeb" stroke="#ffffff"/>
+<text x="756.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.10</text>
+<text x="183" y="689.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">euribor3m</text>
+<rect class="cell" data-row="euribor3m" data-column="age" data-value="0.010767429542" x="195" y="652" width="66" height="66" fill="#fefdfd" stroke="#ffffff"/>
+<text x="228.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.01</text>
+<rect class="cell" data-row="euribor3m" data-column="duration" data-value="-0.032896655702" x="261" y="652" width="66" height="66" fill="#f8fafd" stroke="#ffffff"/>
+<text x="294.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.03</text>
+<rect class="cell" data-row="euribor3m" data-column="campaign" data-value="0.135132510804" x="327" y="652" width="66" height="66" fill="#f6e4e4" stroke="#ffffff"/>
+<text x="360.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.14</text>
+<rect class="cell" data-row="euribor3m" data-column="previous" data-value="-0.454493653608" x="393" y="652" width="66" height="66" fill="#a4b6e1" stroke="#ffffff"/>
+<text x="426.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.45</text>
+<rect class="cell" data-row="euribor3m" data-column="emp.var.rate" data-value="0.972244671152" x="459" y="652" width="66" height="66" fill="#c03d3d" stroke="#ffffff"/>
+<text x="492.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.97</text>
+<rect class="cell" data-row="euribor3m" data-column="cons.price.idx" data-value="0.688230107038" x="525" y="652" width="66" height="66" fill="#d27575" stroke="#ffffff"/>
+<text x="558.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.69</text>
+<rect class="cell" data-row="euribor3m" data-column="cons.conf.idx" data-value="0.277686219664" x="591" y="652" width="66" height="66" fill="#edc7c7" stroke="#ffffff"/>
+<text x="624.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.28</text>
+<rect class="cell" data-row="euribor3m" data-column="euribor3m" data-value="1.000000000000" x="657" y="652" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="690.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<rect class="cell" data-row="euribor3m" data-column="nr.employed" data-value="0.945154431398" x="723" y="652" width="66" height="66" fill="#c24242" stroke="#ffffff"/>
+<text x="756.0" y="689.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.95</text>
+<text x="183" y="755.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11">nr.employed</text>
+<rect class="cell" data-row="nr.employed" data-column="age" data-value="-0.017725131912" x="195" y="718" width="66" height="66" fill="#fbfcfe" stroke="#ffffff"/>
+<text x="228.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.02</text>
+<rect class="cell" data-row="nr.employed" data-column="duration" data-value="-0.044703223162" x="261" y="718" width="66" height="66" fill="#f6f8fc" stroke="#ffffff"/>
+<text x="294.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.04</text>
+<rect class="cell" data-row="nr.employed" data-column="campaign" data-value="0.144094894845" x="327" y="718" width="66" height="66" fill="#f6e2e2" stroke="#ffffff"/>
+<text x="360.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.14</text>
+<rect class="cell" data-row="nr.employed" data-column="previous" data-value="-0.501332929036" x="393" y="718" width="66" height="66" fill="#9bafde" stroke="#ffffff"/>
+<text x="426.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">-0.50</text>
+<rect class="cell" data-row="nr.employed" data-column="emp.var.rate" data-value="0.906970101256" x="459" y="718" width="66" height="66" fill="#c44a4a" stroke="#ffffff"/>
+<text x="492.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.91</text>
+<rect class="cell" data-row="nr.employed" data-column="cons.price.idx" data-value="0.522033977013" x="525" y="718" width="66" height="66" fill="#dd9797" stroke="#ffffff"/>
+<text x="558.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.52</text>
+<rect class="cell" data-row="nr.employed" data-column="cons.conf.idx" data-value="0.100513431838" x="591" y="718" width="66" height="66" fill="#f8ebeb" stroke="#ffffff"/>
+<text x="624.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#111111">0.10</text>
+<rect class="cell" data-row="nr.employed" data-column="euribor3m" data-value="0.945154431398" x="657" y="718" width="66" height="66" fill="#c24242" stroke="#ffffff"/>
+<text x="690.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">0.95</text>
+<rect class="cell" data-row="nr.employed" data-column="nr.employed" data-value="1.000000000000" x="723" y="718" width="66" height="66" fill="#be3737" stroke="#ffffff"/>
+<text x="756.0" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#ffffff">1.00</text>
+<text x="492.0" y="836" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">Pearson r (-1 to +1). Correlation does not establish causation.</text>
+</svg>

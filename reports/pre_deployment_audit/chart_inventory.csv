@@ -1,0 +1,42 @@
+﻿chart/path,kind,purpose / axes summary,validation status
+reports/eda/age_distribution.svg,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/eda/job_subscription_rate.svg,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/eda/month_subscription_rate.svg,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/eda/numeric_correlation_heatmap.svg,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/eda/target_distribution.svg,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/algorithm_rmse_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/best_model_diagnostics.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/coded_value_frequencies.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/cross_validation_rmse.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/features_vs_target.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/intention_item_distributions.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/mae_rmse_r2_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/permutation_importance.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/scale_item_boxplots.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model2/figures/scale_item_correlation_heatmap.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/decision_tree_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/duplicate_safe_v2/precision_recall_curve.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/duplicate_safe_v2/roc_curve.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/knn_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/model_metrics_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/naive_bayes_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/precision_recall_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/roc_curve_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/decision_tree_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/knn_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/mlp_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/model_metrics_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/naive_bayes_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/precision_recall_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/random_forest_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/roc_curve_comparison.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/six_model_run/svm_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+reports/model_evaluation/svm_confusion_matrix.png,Saved report artifact,Static chart image; historical/current applicability depends on path,Present; artifact validation PASS
+Streamlit-rendered: Dataset Explorer — target distribution,Interactive application chart,Records by target class,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: EDA — age distribution,Interactive application chart,Age interval by customer records,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: EDA — job subscription rate,Interactive application chart,Subscription rate by job,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: EDA — month subscription rate,Interactive application chart,Subscription rate by month,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: EDA — numeric correlation heatmap,Interactive application chart,Pearson correlation between numeric fields,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: Model Development — CV F1,Interactive application chart,Mean cross-validation F1 by candidate model,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: Model Evaluation — confusion matrix,Interactive application chart,Predicted vs actual class counts,AppTest render PASS; visual inspection NOT TESTED
+Streamlit-rendered: Model 2 — coded value frequencies,Interactive application chart,Records by observed coded value,AppTest render PASS; visual inspection NOT TESTED
